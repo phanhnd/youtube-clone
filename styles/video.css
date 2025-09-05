@@ -1,0 +1,94 @@
+.video-grid{
+  margin-top: 10px;
+}
+
+.thumbnail-video{
+  position: relative;
+}
+
+.thumbnail-time{
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.thumbnail {
+  width: 100%;
+}
+
+.video-title{
+  margin-top: 0px;
+  font-weight: 600;
+  color: rgb(96, 96, 96);
+  margin-bottom: 10px;
+  vertical-align: 20px;
+}
+
+.video-author{
+  margin-top: 0px;
+  display: block;
+  color: rgb(96, 96, 96);
+  margin-bottom: 0px;
+  font-size: 12px;
+}
+
+.video-stats {
+  margin-top: 0px;
+  display: inline-block;
+  color: rgb(96, 96, 96);
+  font-size: 12px;
+}
+
+
+.video-discription{
+  margin-top: 10px;
+  display: flex;
+  width: 300px;
+}
+
+.ava-author{
+  display: inline-block;
+  width: 50px;
+  margin-right: 10px;
+  height: 50px;
+  border-radius: 50%;
+  margin-top: 0;
+}
+
+.video-detail{
+  display: inline-block;
+  width: 250px;
+}
+
+.video-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 15px;
+  row-gap: 40px;
+}
+
+
+.thumbnail-time{
+  background-color: black;
+  color: white;
+}
+
+@media (max-width: 1050px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1500px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
